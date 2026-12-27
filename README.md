@@ -6,7 +6,7 @@ QQ 机器人的**东方命理 · 术数 · 西方牌占**功能合集。
 > 全部结果由传统术数算法与离线规则引擎自动生成，仅供传统文化学习与娱乐参考，
 > 不构成任何专业建议。
 
-## ✨ 功能一览
+## 功能一览
 
 ### 东方命理
 | 功能 | 指令示例 | 图片 |
@@ -45,7 +45,7 @@ QQ 机器人的**东方命理 · 术数 · 西方牌占**功能合集。
 
 每次排盘/抽牌结果都会附带**本地 AI 解读**（纯离线规则引擎，不联网、无外部大模型）。
 
-## 🚀 快速开始
+## 快速开始
 
 ```bash
 pip install -r requirements.txt
@@ -69,7 +69,7 @@ python main.py
 
 群里 @ 机器人即可使用；私聊（C2C）与频道 @ 亦受支持。
 
-## 📁 项目结构
+## 项目结构
 
 ```
 TianjiQbot/
@@ -106,24 +106,24 @@ TianjiQbot/
         └── decks.py        # 牌占图片渲染（Pillow）
 ```
 
-## 🔒 隐私与安全
+## 隐私与安全
 
 - 代码中**不含任何密钥**：AppID / Secret 全部通过环境变量 `TIANJI_APPID`、`TIANJI_SECRET` 读取。
 - `.gitignore` 已忽略所有本地数据文件（`*.db`、`*.json`、`*.jsonl`、图片等）。
 - 机器人不持久化任何用户数据，不记录聊天内容。
 
-## 🙏 致谢
+## 致谢
 
 - [xuziping-bazi](https://github.com/) —— 四柱排盘引擎思路（MIT）
 - [lunar-python](https://github.com/6tail/lunar-python) —— 农历 / 节气 / 干支换算
 - [qq-botpy](https://github.com/tencent-connect/botpy) —— QQ 机器人官方 SDK
 - Pillow —— 图片渲染
 
-## 📄 License
+## License
 
 MIT License，详见 [LICENSE](LICENSE)。
 
-## ⚠️ 免责声明
+## 免责声明
 
 本项目输出的所有命理、占卜、风水内容均由传统术数算法自动生成，
 仅供传统文化学习与娱乐参考，不构成医疗、投资、婚恋、法律等任何专业建议。
